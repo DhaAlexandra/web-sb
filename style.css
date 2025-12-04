@@ -1,0 +1,401 @@
+/* navbar */
+.nav1 {
+  font-weight: 900;
+  font-size: 30px;
+  color: #362fd9;
+}
+.nav1 span {
+  font-weight: 900;
+  font-size: 30px;
+  color: #000;
+}
+.navbar-nav {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+}
+.btn-masuk {
+  width: 133px;
+  height: 40px;
+  background-color: #362fd9;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 30px;
+}
+/* navbar end*/
+
+/* hero section */
+.text-hero h1 {
+  font-size: 72px;
+  font-weight: 900;
+  color: #2c2c2c;
+  margin-top: 20px;
+}
+.text-hero h1 span {
+  font-size: 72px;
+  font-weight: 900;
+  color: #362fd9;
+  margin-top: 20px;
+}
+.text-hero .subtitle {
+  font-weight: 500;
+  font-size: 20px;
+  color: #747474;
+  margin-top: 10px;
+  line-height: 165%;
+  width: 556px;
+}
+.btn-lg {
+  color: #fff;
+  background-color: #362fd9;
+  width: 247px;
+  height: 68px;
+  font-weight: 700;
+  font-size: 22px;
+  border-radius: 50px;
+  border: none;
+  box-shadow: 0 10px 20px rgba(98, 0, 255, 0.35);
+}
+.btn-lg1 {
+  color: #362fd9;
+  background-color: #fff;
+  width: 186px;
+  height: 68px;
+  font-weight: 700;
+  font-size: 22px;
+  border-radius: 50px;
+  border: solid 2px #362fd9;
+  box-shadow: 0 10px 20px rgba(98, 0, 255, 0.35);
+  margin-left: 20px;
+}
+.tit {
+  color: #000;
+  font-size: 20px;
+  font-weight: 500;
+  margin-top: 50px;
+}
+.hero-img {
+  margin-top: 40px;
+}
+/* hero section end */
+
+/* hero section 2 */
+.judul h2 {
+  font-weight: 700;
+  font-size: 40px;
+  color: #000000;
+}
+.judul span {
+  font-weight: 700;
+  font-size: 40px;
+  color: #362fd9;
+}
+.judul p {
+  font-weight: 500;
+  font-size: 20px;
+  color: #747474;
+  margin-top: 10px;
+}
+.card {
+  width: 239px;
+  height: 284px;
+  background-color: #fff;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.35);
+}
+.card img {
+  width: 60px;
+  height: 60px;
+  margin-top: 50px;
+}
+.card h2 {
+  color: #2c2c2c;
+  font-weight: 600;
+  font-size: 20px;
+  margin-top: 20px;
+}
+.card p {
+  color: #838383;
+  font-weight: 500;
+  font-size: 16px;
+  margin-top: 10px;
+}
+/* hero section 2 end*/
+
+/* hero section 3 */
+.profile h2 {
+  font-weight: 700;
+  font-size: 40px;
+  color: #000000;
+}
+.profile span {
+  font-weight: 700;
+  font-size: 40px;
+  color: #362fd9;
+}
+.text1 h2 {
+  font-weight: 700;
+  font-size: 32px;
+  color: #2c2c2c;
+}
+.text1 p {
+  font-weight: 500;
+  font-size: 18px;
+  color: #777777;
+}
+.btn-kl {
+  color: #fff;
+  background-color: #362fd9;
+  width: 212px;
+  height: 62px;
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: 50px;
+  border: none;
+  box-shadow: 0 10px 20px rgba(98, 0, 255, 0.35);
+}
+/* hero section 3 end*/
+
+/* hero section 4*/
+.jurusan h2 {
+  font-weight: 700;
+  font-size: 40px;
+  color: #000000;
+}
+.jurusan span {
+  font-weight: 700;
+  font-size: 40px;
+  color: #362fd9;
+}
+.jurusan p {
+  font-weight: 500;
+  font-size: 18px;
+  color: #777777;
+}
+.card-jurusan {
+  width: 292px;
+  height: 187px;
+  border-radius: 10px;
+  margin-bottom: 80px;
+  background-color: #362fd9;
+  padding: 25px;
+}
+.foto {
+  background-color: #fff;
+  width: 57px;
+  height: 43px;
+  border-radius: 3px;
+  margin-bottom: 20px;
+}
+.card-jurusan h4 {
+  font-weight: 700;
+  font-size: 18px;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+.card-jurusan a {
+  font-weight: 500;
+  font-size: 14px;
+  color: #dbdbdb;
+  text-decoration: none;
+}
+/* hero section 4 end*/
+
+/* hero section 5*/
+#eskul {
+  background-color: #f0efff;
+}
+.eskul h2 {
+  font-weight: 700;
+  font-size: 40px;
+  color: #000000;
+}
+.eskul span {
+  font-weight: 700;
+  font-size: 40px;
+  color: #362fd9;
+}
+.eskul p {
+  font-weight: 500;
+  font-size: 18px;
+  color: #777777;
+}
+.card-eskul {
+  width: 285px;
+  height: 265px;
+  border-radius: 10px;
+  margin-bottom: 60px;
+  background-color: #ffffff;
+  padding: 25px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.15);
+  margin-top: 50px;
+}
+.card-eskul h4 {
+  color: #2e2e2e;
+  font-weight: 700;
+  font-size: 24px;
+}
+.card-eskul p {
+  color: #999999;
+  font-weight: 500;
+  font-size: 16px;
+}
+/* hero section 5 end*/
+
+/* hero section 6*/
+.berita h2 {
+  font-weight: 700;
+  font-size: 40px;
+  color: #000000;
+}
+.berita span {
+  font-weight: 700;
+  font-size: 40px;
+  color: #362fd9;
+}
+.berita p {
+  font-weight: 500;
+  font-size: 18px;
+  color: #777777;
+}
+.card-berita {
+  width: 270px;
+  height: 332px;
+  border-radius: 10px;
+  margin-top: 40px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.15);
+}
+.card-berita h6 {
+  color: #2e2e2e;
+  font-weight: 700;
+  font-size: 16px;
+}
+.card-berita p {
+  color: #949494;
+  font-weight: 500;
+  font-size: 10px;
+}
+.card-berita a {
+  color: #362fd9;
+  font-weight: 500;
+  font-size: 10px;
+}
+#am {
+  margin-top: 50px;
+}
+.btn-kp {
+  color: #fff;
+  background-color: #362fd9;
+  width: 212px;
+  height: 62px;
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: 50px;
+  border: none;
+  box-shadow: 0 10px 20px rgba(98, 0, 255, 0.35);
+}
+/* hero section 6 end*/
+
+/* hero section 7 */
+#dokumentasi {
+  background-color: #362fd9;
+  height: 850px;
+}
+.dokumentasi h4 {
+  font-weight: 700;
+  font-size: 40px;
+  color: #ffffff;
+  padding-top: 80px;
+  padding-bottom: 40px;
+}
+.card-dokumentasi {
+  height: 318px;
+  width: 384px;
+  border-radius: 3px;
+}
+.card-dokumentasi h4 {
+  font-weight: 700;
+  font-size: 24px;
+  color: #262626;
+}
+.card-dokumentasi p {
+  font-weight: 500;
+  font-size: 15px;
+  color: #202020;
+}
+.overlay {
+  background-color: rgba(255, 255, 255, 0.6);
+  height: 166px;
+  width: 318px;
+  margin-top: 218px;
+}
+/* hero section 7 end*/
+
+/* hero section 8 */
+.alumni h4 {
+  font-weight: 700;
+  font-size: 40px;
+  color: #000000;
+}
+.alumni span {
+  font-weight: 700;
+  font-size: 40px;
+  color: #362fd9;
+}
+.text-alumni h4 {
+  font-weight: 700;
+  font-size: 32px;
+  color: #262626;
+  line-height: 140%;
+}
+.text-alumni h6 {
+  font-weight: 500;
+  font-size: 13px;
+  color: #202020;
+}
+.text-alumni p {
+  font-weight: 500;
+  font-size: 13px;
+  color: #989898;
+}
+.text-alumni a {
+  font-weight: 600;
+  font-size: 10px;
+  color: #362fd9;
+}
+/* hero section 8 end*/
+/* fotter*/
+#fotter{
+  background-color: #362fd9;
+  height: 251px;
+}
+.fotter{
+  padding-top: 70px;
+}
+.fotter h2{
+  font-weight: 900;
+  font-size: 30px;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+.fotter p{
+  font-weight: 500;
+  font-size: 14px;
+  color: #ffffff;
+  width: 371px;
+}
+.fotter1{
+  padding-top: 80px;
+}
+.fotter1 img{
+  margin-bottom: 20px;
+}
+.fotter1 p{
+  color: #fff;
+  font-size: 14px;
+  font-weight: 400;
+  text-align: right;
+}
+/* fotter end*/
